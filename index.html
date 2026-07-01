@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>瓒呮椂璁块棶鐢宠 - i鍥界綉</title>
+<title>超时访问申请 - i国网</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
 body{
@@ -13,7 +13,7 @@ body{
 .mobile-wrap{
   width:390px;min-height:100vh;background:#F0F2F5;position:relative;overflow-x:hidden;
 }
-/* ===== 瀵艰埅鏍?===== */
+/* ===== 导航栏 ===== */
 .nav-bar{
   background:#12A39F;color:#fff;height:48px;
   display:flex;align-items:center;padding:0 12px;
@@ -22,14 +22,14 @@ body{
 .nav-back{font-size:22px;margin-right:8px;cursor:pointer;line-height:1;user-select:none;}
 .nav-title{flex:1;text-align:center;margin-right:30px;}
 
-/* ===== 椤甸潰瀹瑰櫒 ===== */
+/* ===== 页面容器 ===== */
 .page{display:none;height:100vh;overflow-y:auto;}
 .page.active{display:block;}
 
-/* ===== 鍐呭鍖?===== */
+/* ===== 内容区 ===== */
 .page-content{padding:12px 16px 100px;}
 
-/* ===== 鍖哄潡鍗＄墖 ===== */
+/* ===== 区块卡片 ===== */
 .section-card{
   background:#fff;border-radius:12px;padding:18px 16px;margin-bottom:14px;
   box-shadow:0 1px 6px rgba(0,0,0,0.04);
@@ -46,7 +46,7 @@ body{
 }
 .section-label{font-size:17px;font-weight:700;color:#1A2840;}
 
-/* ===== 鍙戣捣鐢宠鎸夐挳 ===== */
+/* ===== 发起申请按钮 ===== */
 .apply-bar{
   display:flex;gap:12px;padding:12px 16px;background:#F0F2F5;
 }
@@ -60,7 +60,7 @@ body{
 }
 .btn-apply:active{transform:scale(0.97);box-shadow:0 2px 8px rgba(18,163,159,0.3);}
 
-/* ===== 鍘嗗彶鍒楄〃 ===== */
+/* ===== 历史列表 ===== */
 .history-list{padding:0 16px 20px;}
 .history-card{
   background:#fff;border-radius:12px;padding:16px;
@@ -85,14 +85,14 @@ body{
   font-size:12px;color:#A0AEC0;margin-top:8px;
 }
 
-/* ===== 绌虹姸鎬?===== */
+/* ===== 空状态 ===== */
 .empty-state{
   padding:60px 20px;text-align:center;color:#C0CAD5;
 }
 .empty-state .es-icon{font-size:48px;margin-bottom:10px;display:block;}
 .empty-state p{font-size:15px;}
 
-/* ===== 韬唤鍗★紙鍙傝€冩枃妗ｉ鏍硷級 ===== */
+/* ===== 身份卡（参考文档风格） ===== */
 .identity-card{
   background:linear-gradient(135deg,#E6F7F6,#F0FAF9);
   border-radius:12px;padding:20px;margin-bottom:14px;
@@ -102,7 +102,7 @@ body{
   font-size:14px;color:#7B8BA3;margin-bottom:14px;
   display:flex;align-items:center;gap:6px;
 }
-.identity-card .ic-title::before{content:'馃懁';font-size:16px;}
+.identity-card .ic-title::before{content:'👤';font-size:16px;}
 .identity-row{
   display:flex;align-items:center;padding:8px 0;border-bottom:1px solid #E5ECF6;
 }
@@ -114,7 +114,7 @@ body{
   font-size:16px;color:#1A2840;font-weight:600;
 }
 
-/* ===== 琛ㄥ崟瀛楁 ===== */
+/* ===== 表单字段 ===== */
 .field-row{padding:12px 0;}
 .field-row:last-child{padding-bottom:0;}
 .field-label{
@@ -124,7 +124,7 @@ body{
 .field-label .required{color:#F54A4A;}
 .field-hint{font-size:13px;color:#A0AEC0;margin-bottom:8px;}
 
-/* 鏃堕棿閫夋嫨琛?*/
+/* 时间选择行 */
 .time-row{display:flex;align-items:center;gap:8px;}
 .time-row .tr-block{flex:1;min-width:0;}
 .time-row .tr-sep{color:#A0AEC0;font-size:14px;flex-shrink:0;}
@@ -147,7 +147,7 @@ body{
 .textarea-input::placeholder{color:#BCC4D0;}
 .char-count{text-align:right;font-size:13px;color:#A0AEC0;margin-top:6px;}
 
-/* ===== 搴曢儴鎿嶄綔鏍?===== */
+/* ===== 底部操作栏 ===== */
 .bottom-bar{
   position:fixed;bottom:0;width:390px;max-width:100%;
   background:#fff;padding:12px 16px;
@@ -181,7 +181,7 @@ body{
   to{opacity:1;transform:translateX(-50%) translateY(0);}
 }
 
-/* ===== 鎻愪氦鎴愬姛寮圭獥 ===== */
+/* ===== 提交成功弹窗 ===== */
 .success-overlay{
   position:fixed;top:0;left:0;width:100%;height:100%;
   background:rgba(0,0,0,0.5);z-index:300;display:none;
@@ -201,7 +201,7 @@ body{
   font-size:16px;color:#fff;cursor:pointer;font-weight:700;
 }
 
-/* ===== 椤甸潰杩囨浮 ===== */
+/* ===== 页面过渡 ===== */
 .page.slide-in{animation:slideIn 0.28s ease-out;}
 @keyframes slideIn{
   from{transform:translateX(100%);opacity:0.6;}
@@ -215,66 +215,66 @@ body{
 <!-- ===================== Toast ===================== -->
 <div class="toast" id="toast"></div>
 
-<!-- ===================== 椤甸潰1锛氱敵璇蜂富椤?===================== -->
+<!-- ===================== 页面1：申请主页 ===================== -->
 <div class="page active" id="page1">
   <div class="nav-bar">
     <span style="width:30px"></span>
-    <span class="nav-title">瓒呮椂璁块棶鐢宠</span>
+    <span class="nav-title">超时访问申请</span>
   </div>
 
   <div class="apply-bar">
-    <button class="btn-apply" onclick="goPage2()">锛?鍙戣捣鐢宠</button>
+    <button class="btn-apply" onclick="goPage2()">＋ 发起申请</button>
   </div>
 
   <div class="section-card" style="padding:12px 16px;margin:0 16px 14px;">
     <div class="section-header" style="margin-bottom:0;padding-bottom:0;border-bottom:none;">
-      <span class="section-num">鈸?/span>
-      <span class="section-label">鐢宠璁板綍</span>
+      <span class="section-num">⓵</span>
+      <span class="section-label">申请记录</span>
     </div>
   </div>
 
   <div class="history-list" id="historyList"></div>
 </div>
 
-<!-- ===================== 椤甸潰2锛氱敵璇疯〃鍗?===================== -->
+<!-- ===================== 页面2：申请表单 ===================== -->
 <div class="page" id="page2">
   <div class="nav-bar">
-    <span class="nav-back" onclick="goPage1()">鈥?/span>
-    <span class="nav-title">鎻愪氦鐢宠</span>
+    <span class="nav-back" onclick="goPage1()">‹</span>
+    <span class="nav-title">提交申请</span>
   </div>
 
   <div class="page-content">
 
-    <!-- 韬唤鍗?-->
+    <!-- 身份卡 -->
     <div class="identity-card">
-      <div class="ic-title">绯荤粺宸茶瘑鍒偍鐨勮韩浠戒俊鎭紝璇风‘璁ゆ棤璇?/div>
+      <div class="ic-title">系统已识别您的身份信息，请确认无误</div>
       <div class="identity-row">
-        <span class="ir-label">濮撳悕</span>
-        <span class="ir-value">寮犳槑</span>
+        <span class="ir-label">姓名</span>
+        <span class="ir-value">张明</span>
       </div>
       <div class="identity-row">
-        <span class="ir-label">宸ュ彿</span>
+        <span class="ir-label">工号</span>
         <span class="ir-value">GH2024001</span>
       </div>
       <div class="identity-row">
-        <span class="ir-label">閮ㄩ棬</span>
-        <span class="ir-value">鍥界綉淇￠€毬烽」鐩鐞嗛儴</span>
+        <span class="ir-label">部门</span>
+        <span class="ir-value">国网信通·项目管理部</span>
       </div>
     </div>
 
-    <!-- 璁块棶鏃舵 -->
+    <!-- 访问时段 -->
     <div class="section-card">
       <div class="section-header">
-        <span class="section-num">鈸?/span>
-        <span class="section-label">璁块棶鏃舵</span>
+        <span class="section-num">⓶</span>
+        <span class="section-label">访问时段</span>
       </div>
       <div class="field-row">
-        <div class="field-hint">閫夋嫨浣犻渶瑕佽闂殑鏃堕棿鑼冨洿</div>
+        <div class="field-hint">选择你需要访问的时间范围</div>
         <div class="time-row">
           <div class="tr-block">
             <input class="datetime-input" type="datetime-local" id="startTime">
           </div>
-          <span class="tr-sep">鑷?/span>
+          <span class="tr-sep">至</span>
           <div class="tr-block">
             <input class="datetime-input" type="datetime-local" id="endTime">
           </div>
@@ -282,88 +282,88 @@ body{
       </div>
     </div>
 
-    <!-- 鐢宠鍘熷洜 -->
+    <!-- 申请原因 -->
     <div class="section-card">
       <div class="section-header">
-        <span class="section-num">鈸?/span>
-        <span class="section-label">鐢宠鍘熷洜</span>
+        <span class="section-num">⓷</span>
+        <span class="section-label">申请原因</span>
       </div>
       <div class="field-row">
-        <div class="field-label">鐢宠鍘熷洜<span class="required">*</span></div>
-        <textarea class="textarea-input" id="reasonInput" maxlength="200" placeholder="璇疯鏄庤秴鏃惰闂殑鍘熷洜锛屼緥濡傦細绱ф€ヤ换鍔″鐞嗭紝闇€瑕佷复鏃惰闂郴缁熷鍑烘暟鎹€?></textarea>
+        <div class="field-label">申请原因<span class="required">*</span></div>
+        <textarea class="textarea-input" id="reasonInput" maxlength="200" placeholder="请说明超时访问的原因，例如：紧急任务处理，需要临时访问系统导出数据…"></textarea>
         <div class="char-count"><span id="charCount">0</span>/200</div>
       </div>
     </div>
 
   </div>
 
-  <!-- 搴曢儴鎻愪氦鏍?-->
+  <!-- 底部提交栏 -->
   <div class="bottom-bar">
-    <button class="btn-submit" id="submitBtn" onclick="handleSubmit()">鎻愪氦鐢宠</button>
+    <button class="btn-submit" id="submitBtn" onclick="handleSubmit()">提交申请</button>
   </div>
 </div>
 
-<!-- ===================== 鎻愪氦鎴愬姛寮圭獥 ===================== -->
+<!-- ===================== 提交成功弹窗 ===================== -->
 <div class="success-overlay" id="successOverlay">
   <div class="success-dialog">
-    <div class="sd-icon">鉁?/div>
-    <div class="sd-title">鐢宠宸叉彁浜?/div>
-    <div class="sd-desc">鎮ㄥ凡纭鏈汉鎿嶄綔锛?br>璇锋寜姝ｅ父娴佺▼璁块棶绯荤粺鍗冲彲</div>
-    <button class="sd-btn" onclick="closeSuccess()">鎴戠煡閬撲簡</button>
+    <div class="sd-icon">✅</div>
+    <div class="sd-title">申请已提交</div>
+    <div class="sd-desc">您已确认本人操作，<br>请按正常流程访问系统即可</div>
+    <button class="sd-btn" onclick="closeSuccess()">我知道了</button>
   </div>
 </div>
 
 </div>
 
 <script>
-// ===== 妯℃嫙鍘嗗彶鏁版嵁 =====
+// ===== 模拟历史数据 =====
 const mockHistory = [
   {
     id:3,startTime:'2026-06-30 18:00',endTime:'2026-07-01 08:30',
-    reason:'椤圭洰鍏抽敭鏁版嵁瀵煎嚭锛岄渶鍦ㄩ潪宸ヤ綔鏃舵鎸佺画鎿嶄綔',
+    reason:'项目关键数据导出，需在非工作时段持续操作',
     status:'approved',applyTime:'2026-06-30 17:55'
   },
   {
     id:2,startTime:'2026-06-29 19:30',endTime:'2026-06-30 08:30',
-    reason:'绱ф€ヤ换鍔″鐞嗭紝閰嶅悎杩愮淮瀹屾垚绯荤粺鍗囩骇楠岃瘉',
+    reason:'紧急任务处理，配合运维完成系统升级验证',
     status:'approved',applyTime:'2026-06-29 19:25'
   },
   {
     id:1,startTime:'2026-06-27 20:00',endTime:'2026-06-28 08:30',
-    reason:'鏈堟湯鎶ヨ〃缂栧埗锛岄渶鍔犵彮瀹屾垚鏁版嵁姹囨€?,
+    reason:'月末报表编制，需加班完成数据汇总',
     status:'approved',applyTime:'2026-06-27 19:50'
   }
 ];
 
 const statusMap={
-  approved:{text:'宸插畬鎴?,cls:'hc-status-approved'},
-  pending:{text:'瀹℃壒涓?,cls:'hc-status-pending'},
-  rejected:{text:'宸查┏鍥?,cls:'hc-status-rejected'}
+  approved:{text:'已完成',cls:'hc-status-approved'},
+  pending:{text:'审批中',cls:'hc-status-pending'},
+  rejected:{text:'已驳回',cls:'hc-status-rejected'}
 };
 
 function escapeHtml(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;}
 
-// ===== 娓叉煋鍘嗗彶鍒楄〃 =====
+// ===== 渲染历史列表 =====
 function renderHistory(){
   var c=document.getElementById('historyList');
   if(mockHistory.length===0){
-    c.innerHTML='<div class="empty-state"><span class="es-icon">馃搵</span><p>鏆傛棤鐢宠璁板綍</p></div>';
+    c.innerHTML='<div class="empty-state"><span class="es-icon">📋</span><p>暂无申请记录</p></div>';
     return;
   }
   c.innerHTML=mockHistory.map(function(h){
     var st=statusMap[h.status]||statusMap.pending;
     return '<div class="history-card">'+
       '<div class="hc-head">'+
-        '<span class="hc-time">'+h.startTime+' 锝?'+h.endTime+'</span>'+
+        '<span class="hc-time">'+h.startTime+' ～ '+h.endTime+'</span>'+
         '<span class="hc-status '+st.cls+'">'+st.text+'</span>'+
       '</div>'+
       '<div class="hc-reason">'+escapeHtml(h.reason)+'</div>'+
-      '<div class="hc-meta">鎻愪氦鏃堕棿锛?+h.applyTime+'</div>'+
+      '<div class="hc-meta">提交时间：'+h.applyTime+'</div>'+
     '</div>';
   }).join('');
 }
 
-// ===== 椤甸潰鍒囨崲 =====
+// ===== 页面切换 =====
 var sliding=false;
 function goPage2(){
   if(sliding)return;
@@ -372,17 +372,18 @@ function goPage2(){
   p2.classList.add('active','slide-in');
   sliding=true;setTimeout(function(){sliding=false;},300);
   setDefaultTime();
-  // 閲嶇疆鐘舵€?  document.getElementById('reasonInput').value='';
+  // 重置状态
+  document.getElementById('reasonInput').value='';
   document.getElementById('charCount').textContent='0';
   var sb=document.getElementById('submitBtn');
-  sb.disabled=false;sb.textContent='鎻愪氦鐢宠';
+  sb.disabled=false;sb.textContent='提交申请';
 }
 function goPage1(){
   document.getElementById('page2').classList.remove('active','slide-in');
   document.getElementById('page1').classList.add('active');
 }
 
-// ===== 璁剧疆榛樿鏃堕棿 =====
+// ===== 设置默认时间 =====
 function setDefaultTime(){
   var now=new Date();
   var pad=function(n){return String(n).padStart(2,'0');};
@@ -397,26 +398,27 @@ function setDefaultTime(){
   document.getElementById('endTime').value=endStr;
 }
 
-// ===== 瀛楁暟缁熻 =====
+// ===== 字数统计 =====
 document.getElementById('reasonInput').addEventListener('input',function(){
   document.getElementById('charCount').textContent=this.value.length;
 });
 
-// ===== 鎻愪氦 =====
+// ===== 提交 =====
 function handleSubmit(){
   var reason=document.getElementById('reasonInput').value.trim();
   var start=document.getElementById('startTime').value;
   var end=document.getElementById('endTime').value;
 
-  if(!reason){showToast('璇峰～鍐欑敵璇峰師鍥?);return;}
-  if(!start||!end){showToast('璇烽€夋嫨璁块棶鏃舵');return;}
-  if(new Date(start)>=new Date(end)){showToast('缁撴潫鏃堕棿蹇呴』鏅氫簬寮€濮嬫椂闂?);return;}
+  if(!reason){showToast('请填写申请原因');return;}
+  if(!start||!end){showToast('请选择访问时段');return;}
+  if(new Date(start)>=new Date(end)){showToast('结束时间必须晚于开始时间');return;}
 
   var sb=document.getElementById('submitBtn');
-  sb.disabled=true;sb.textContent='鎻愪氦涓€?;
+  sb.disabled=true;sb.textContent='提交中…';
 
   setTimeout(function(){
-    // 娣诲姞鍒板巻鍙?    var pad=function(n){return String(n).padStart(2,'0');};
+    // 添加到历史
+    var pad=function(n){return String(n).padStart(2,'0');};
     var d=new Date();
     var applyTime=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes());
 
@@ -435,7 +437,7 @@ function handleSubmit(){
     });
     renderHistory();
 
-    // 鏄剧ず鎴愬姛寮圭獥
+    // 显示成功弹窗
     document.getElementById('successOverlay').classList.add('show');
   },800);
 }
@@ -453,7 +455,7 @@ function showToast(msg){
   t._timeout=setTimeout(function(){t.classList.remove('show');},2500);
 }
 
-// ===== 鍒濆鍖?=====
+// ===== 初始化 =====
 renderHistory();
 </script>
 </body>
